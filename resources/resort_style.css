@@ -1,0 +1,59 @@
+/*
+  grey: #6E7177
+  grey purple: #655963
+  off white: #C2B7A9
+  deep red: #6F0806
+  off brown: #AC8C5C
+*/
+
+h1,
+h2 {
+  color: #655963;
+}
+
+h1 {
+  text-align: center;
+}
+
+th,
+td {
+  border-color: #6F0806;
+  border-style: solid;
+  padding: 10px;
+  border-width: 4px;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+a {
+  color: #6F0806;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #AC8C5C;
+}
+
+img {
+  max-width: 720px;
+  height: auto;
+  padding: 18px;
+  background-color: #AC8C5C;
+  border-radius: 18px;
+}
+
+p {
+  margin-right: 25%;
+}
+
+body {
+  padding: 32px;
+  background-color: #C2B7A9;
+}
+
+li {
+  color: #6E7177;
+}
